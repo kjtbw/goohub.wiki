@@ -22,6 +22,7 @@
 ### redisに保存する形式
 + action_id:{application:{aaa}, process:{bbb}, export:{ccc}}
 + aaaは，slack:channelや，mail:example@adressなど
+    + 現在は，action_idとapplicationがほぼ同一のものとして扱われている
 + bbbは，method名
 + cccは，method名
 	+ bbbとcccについて，現在は，合わせて一つのmethodなので，分割する必要あり
