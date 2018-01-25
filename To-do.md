@@ -26,4 +26,5 @@
 + bbbは，method名
 + cccは，method名
 	+ bbbとcccについて，現在は，合わせて一つのmethodなので，分割する必要あり
+    + 内部的には，root methods がbbb と　ccc を合わせもっているので，root methods のみDBに保存してもよいかも
 
