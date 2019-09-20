@@ -5,7 +5,7 @@
 `$goohub sinatra`コマンドは，`localhost:4567`にHTTPサーバを立てるコマンドである．
 これは，他のサービスとの連携のために利用できる．
 たとえば，`goohub-gui`と連携することで，GUIを用いてgoohubのリソースを操作できる．
-+ 参考: https://github.com/kjtbw/goohub-gui
+1. [[https://github.com/kjtbw/goohub-gui][goohub-gui]]
 
 * API
 sinatraコマンドで立てたサーバは以下のAPIをもつ．
@@ -24,7 +24,7 @@ sinatraコマンドで立てたサーバは以下のAPIをもつ．
 | POST        | /funnels                | POSTされたfunnel, filter, action, outletをDBに保存                                                                            |
 |             | /info/exec_funnel       | settings.yml中のexec_funnelを，POSTされたexec_funnelで更新                                                                    |
 
-+ カレンダの形式: https://developers.google.com/calendar/v3/reference/calendarList?hl=ja#resource
-+ 予定の形式: https://developers.google.com/calendar/v3/reference/events?hl=ja
-+ funnel, filter, action, outletの形式: https://github.com/kjtbw/goohub/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E3%81%8C%E6%8C%87%E5%AE%9A%E3%81%99%E3%82%8B%E3%83%AB%E3%83%BC%E3%83%AB%E3%81%AE%E5%BD%A2%E5%BC%8F
-+ settings.yml内のデータの形式: https://github.com/kjtbw/goohub/tree/dev_master#install-and-setup
++ [[https://developers.google.com/calendar/v3/reference/calendarList?hl=ja][カレンダのデータ構造 ]]
++  [[https://developers.google.com/calendar/v3/reference/events?hl=ja][予定のデータ構造]]
++ [[https://github.com/kjtbw/goohub/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E3%81%8C%E6%8C%87%E5%AE%9A%E3%81%99%E3%82%8B%E3%83%AB%E3%83%BC%E3%83%AB%E3%81%AE%E5%BD%A2%E5%BC%8F][funnel, filter, action, outletのデータ構造]]
++ [[https://github.com/kjtbw/goohub/tree/dev_master#install-and-setup][settings.yml内のデータ構造]]
