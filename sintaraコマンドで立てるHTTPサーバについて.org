@@ -1,0 +1,30 @@
+* はじめに
+本文書では，`$goohub sinatra`コマンドで立てたHTTPサーバのポートやAPIについて説明する．
+
+* sinatraコマンドについて
+`$goohub sinatra`コマンドは，`localhost:4567`にHTTPサーバを立てるコマンドである．
+これは，他のサービスとの連携のために利用できる．
+たとえば，`goohub-gui`と連携することで，GUIを用いてgoohubのリソースを操作できる．
++ 参考: https://github.com/kjtbw/goohub-gui
+
+* API
+sinatraコマンドで立てたサーバは以下のAPIをもつ．
+
+| HTTP Method | PATH                    | about  of responce                                                                                                            |
+|-------------+-------------------------+-------------------------------------------------------------------------------------------------------------------------------|
+| GET         | /                       | "Hello! This is goohub server" という文字列を返却                                                                             |
+|             | /info/calendars         | goohubで閲覧できるカレンダの情報をjson形式で返却                                                                              |
+|             | /info/key?              | settings.yml中のkeyに対応する値をjson形式で返却，keyがない場合はsettings.ymlの内容をすべて返却                                |
+|             | /funnels/:name?       | funnels中のnameをもつfunnelを返却，nameがない場合は，fuunelの一覧を返却                                                       |
+|             | /filters/:name?       | filters中のnameをもつfilterを返却，nameがない場合は，filterの一覧を返却                                                       |
+|             | /actions/:name?       | actions中のnameをもつactionを返却，nameがない場合は，actionの一覧を返却                                                       |
+|             | /outlets/:name?       | outlets中のnameをもつoutletを返却，nameがない場合は，outletの一覧を返却                                                       |
+|             | /calendars/:id?       | idのカレンダ内の予定がある期間(period)を，yyyy-mmの形式で返却，idが内場合は，予定があるすべてのカレンダについて，periodを返却 |
+|             | /calendars/:id?/:period  | idのカレンダ内の，period(yyyy-mm)の期間の予定を返却                                                                           |
+| POST        | /funnels                | POSTされたfunnel, filter, action, outletをDBに保存                                                                            |
+|             | /info/exec_funnel       | settings.yml中のexec_funnelを，POSTされたexec_funnelで更新                                                                    |
+
++ カレンダの形式: https://developers.google.com/calendar/v3/reference/calendarList?hl=ja#resource
++ 予定の形式: https://developers.google.com/calendar/v3/reference/events?hl=ja
++ funnel, filter, action, outletの形式: https://github.com/kjtbw/goohub/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E3%81%8C%E6%8C%87%E5%AE%9A%E3%81%99%E3%82%8B%E3%83%AB%E3%83%BC%E3%83%AB%E3%81%AE%E5%BD%A2%E5%BC%8F
++ settings.yml内のデータの形式: https://github.com/kjtbw/goohub/tree/dev_master#install-and-setup
