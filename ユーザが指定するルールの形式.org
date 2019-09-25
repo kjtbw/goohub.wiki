@@ -43,7 +43,7 @@ summary, location, descriptionには文字列が入る．dtstart, dtendには日
 |-------------------------------------------------------+---------------------------------------------------------------------------|
 | summary : str                                         | 部分一致，summaryにstrを含む．                                            |
 | summary : /regular\_expansion/                        | 正規表現(regular\_expansion) に合致する．                                 |
-| summary : str1 & summary : str2                       | summaryにstr1とstr2を含む．orの場合は`|`と表記する．                       |
+| summary : str1 & summary : str2                       | summaryにstr1とstr2を含む．orの場合は｜と表記する．                       |
 | ! summary : str                                       | 論理式の逆転，summaryにstrを含まない．                                    |
 | summary : str1 and (summary : str2 or summary : str3) | 論理式のグループ化, summaryにstr1を含み，かつstr2かstr3のどちらかを含む． |
 | dtstart : YYYY-MM-DD .. YYYY-MM-DD                    | 日付の範囲指定，dtstartの日付が範囲に含まれている．                       |
