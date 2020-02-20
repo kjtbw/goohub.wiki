@@ -1,10 +1,10 @@
 * はじめに
-本文書では，`$goohub sinatra`コマンドで立てたHTTPサーバのポートやAPIについて説明する．
+本文書では， =$goohub sinatra= コマンドで立てたHTTPサーバのポートやAPIについて説明する．
 
 * sinatraコマンドについて
-`$goohub sinatra`コマンドは，`localhost:4567`にHTTPサーバを立てるコマンドである．
+=$goohub sinatra= コマンドは，=localhost:4567= にHTTPサーバを立てるコマンドである．
 これは，他のサービスとの連携のために利用できる．
-たとえば，`goohub-gui`と連携することで，GUIを用いてgoohubのリソースを操作できる．
+たとえば， =goohub-gui= と連携することで，GUIを用いてgoohubのリソースを操作できる．
 1. [[https://github.com/kjtbw/goohub-gui][goohub-gui]]
 
 * API
